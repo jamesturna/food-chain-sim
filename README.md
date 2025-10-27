@@ -1,0 +1,1 @@
+School Project used to demonstrate knowledge and use of Design Patterns and Object Oriented Programming.

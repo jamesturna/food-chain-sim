@@ -1,0 +1,151 @@
+{
+  "Grower":
+    [
+      {"id": 1, "marginRate":  2.0},
+      {"id": 2, "marginRate":  1.5},
+      {"id": 3, "marginRate":  1.5},
+      {"id": 4, "marginRate":  1.5}
+    ],
+  "Processor": [
+    {"id": 5, "marginRate":  4.0},
+    {"id": 6, "marginRate":  1.5},
+    {"id": 7, "marginRate":  1.5}
+  ],
+  "Supplier": [
+    {"id": 8, "marginRate":  8.0},
+    {"id": 9, "marginRate":  1.5},
+    {"id": 10, "marginRate":  1.5}
+  ],
+  "Retailer": [
+    {"id": 11, "marginRate":  16.0},
+    {"id": 12, "marginRate":  1.5},
+    {"id": 13, "marginRate":  1.5}
+  ],
+  "Logistic": [
+    {"id": 14, "marginRate":  32.0},
+    {"id": 15, "marginRate":  1.5},
+    {"id": 16, "marginRate":  1.5}
+  ],
+  "Customer": [
+    {"id": 17, "marginRate":  0.0}
+  ],
+
+  "Setup": {
+    "1": {
+      "s": 5,
+      "foods": ["pork"],
+      "channels": ["payment", "meat"]
+    },
+
+    "2": {
+      "s": 6,
+      "foods": ["apple"],
+      "channels": ["payment", "fruit"]
+    },
+
+    "3": {
+      "s": 6,
+      "foods": ["orange"],
+      "channels": ["payment", "fruit"]
+    },
+
+    "4": {
+      "s": 7,
+      "foods": ["tomato"],
+      "channels": ["payment", "vegetable"]
+    },
+
+    "5": {
+      "s": 8,
+      "foods": ["pork", "beef"],
+      "channels": ["payment", "meat"]
+    },
+
+    "6": {
+      "s": 9,
+      "foods": ["orange"],
+      "channels": ["payment", "fruit"]
+    },
+
+    "7": {
+      "s": 10,
+      "foods": ["tomato"],
+      "channels": ["payment", "vegetable"]
+    },
+
+    "8": {
+      "s": 11,
+      "foods": ["pork"],
+      "channels": ["payment", "meat"]
+    },
+
+    "9": {
+      "s": 12,
+      "foods": ["orange"],
+      "channels": ["payment", "fruit"]
+    },
+
+    "10": {
+      "s": 13,
+      "foods": ["tomato"],
+      "channels": ["payment", "vegetable"]
+    },
+
+    "11": {
+      "s": 14,
+      "foods": ["pork"],
+      "channels": ["payment", "meat"]
+    },
+
+    "12": {
+      "s": 15,
+      "foods": ["orange"],
+      "channels": ["payment", "fruit"]
+    },
+
+    "13": {
+      "s": 16,
+      "foods": ["tomato"],
+      "channels": ["payment", "vegetable"]
+    },
+
+    "14": {
+      "s": 17,
+      "foods": ["pork"],
+      "channels": ["payment", "meat"]
+    },
+
+    "15": {
+      "s": 17,
+      "foods": ["orange"],
+      "channels": ["payment", "fruit"]
+    },
+
+    "16": {
+      "s": 17,
+      "foods": ["tomato"],
+      "channels": ["payment", "vegetable"]
+    },
+
+    "17": {
+      "s": null,
+      "foods": ["pork", "orange", "tomato"],
+      "channels": ["payment", "fruit", "meat", "vegetable"]
+    }
+  },
+
+  "Roots": [1, 2, 3, 4],
+
+  "Foods": {
+    "Pork": [
+      {"amount":  10, "receiver": 1, "time": 0}
+    ],
+    "Beef": [],
+    "Apple": [],
+    "Orange": [
+      {"amount": 350, "receiver": 3, "time": 3},
+    ],
+    "Tomato": [],
+    "Potato": []
+  }
+}
